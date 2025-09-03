@@ -1,0 +1,33 @@
+@startuml
+
+class MoviesController {
+  -service: MovieSearchService
+  +get_movies_by_title(title: String): List<Movie>
+}
+
+class MovieSearchService {
+  -_apiKey: String
+  +search_movies_by_title(title: String): List<Movie>
+}
+
+class Movie {
+    -adult: Boolean
+    -backdropPath: String
+    -genreIds: List<Integer>
+    -id: Integer
+    -originalLanguage: String
+    -originalTitle: String
+    -overview: String
+    -popularity: Float
+    -posterPath: String
+    -releaseDate: Date
+    -title: String
+    -video: Boolean
+    -voteAverage: Float
+    -voteCount: Integer
+}
+
+MoviesController --> MovieSearchService : uses
+MovieSearchService --> Movie : returns
+
+@enduml

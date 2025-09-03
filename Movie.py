@@ -21,20 +21,20 @@ class Movie:
         self.voteAverage = voteAverage
         self.voteCount = voteCount
 
-    def toList(movies: List["Movie"]):
-        return [{
-                "adult": m.adult,
-                "backdropPath": m.backdropPath,
-                "genreIds": m.genreIds,
-                "id": m.id,
-                "originalLanguage": m.originalLanguage,
-                "originalTitle": m.originalTitle,
-                "overview": m.overview,
-                "popularity": m.popularity,
-                "posterPath": m.posterPath,
-                "releaseDate": m.releaseDate,
-                "title": m.title,
-                "video": m.video,
-                "voteAverage": m.voteAverage,
-                "voteCount": m.voteCount
-        } for m in movies]
+    def __str__(self):
+        return (
+        f"Title: {self.title}\n"
+        f"Release Date: {self.releaseDate}\n"
+        f"ID: {self.id}\n"
+        f"Original Language: {self.originalLanguage}\n"
+        f"Original Title: {self.originalTitle}\n"
+        f"Adult: {self.adult}\n"
+        f"Backdrop Path: {self.backdropPath}\n"
+        f"Poster Path: {self.posterPath}\n"
+        f"Popularity: {self.popularity}\n"
+        f"Vote Average: {self.voteAverage}\n"
+        f"Vote Count: {self.voteCount}\n"
+        f"Video: {self.video}\n"
+        f"Genre IDs: {self.genreIds}\n"
+        f"Overview: {self.overview}\n"
+    )

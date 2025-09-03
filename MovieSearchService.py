@@ -3,7 +3,7 @@ from typing import List
 from Movie import Movie
 
 class MovieSearchService:
-    def __init__(self):
+    def _init_(self):
         self._api_key = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI2NGJmZDE5NzEzNTRiYjg2YWI2MTc1MWU1YTdkOTc2MyIsIm5iZiI6MTc1Njg3MTQzMi41ODMwMDAyLCJzdWIiOiI2OGI3YmIwODc2MThiZDM1YzExYmFmMWUiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.XbMV4PGH9HN2fwYlTgeewxjIMW6sBABcwwA-dXayA2U"
 
 
@@ -40,4 +40,3 @@ class MovieSearchService:
             movies.append(movie)
 
         return movies
-    
